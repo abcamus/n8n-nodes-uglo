@@ -37,14 +37,14 @@
   "scripts": {
     "check": "node --check nodes/Uglo/Uglo.node.js && node --check credentials/UgloApi.credentials.js"
   },
-  "dependencies": {
-    "n8n-workflow": "^1.0.0"
-  },
   "engines": {
     "node": ">=18.0.0"
   },
   "publishConfig": {
     "access": "public",
     "provenance": true
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
   }
 }
