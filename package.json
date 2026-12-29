@@ -1,7 +1,7 @@
 {
   "name": "n8n-nodes-uglo",
   "version": "0.1.0",
-  "description": "n8n community node for Uglo — one gateway for 20 cloud storage services",
+  "description": "n8n community node for Uglo \u2014 one gateway for 20 cloud storage services",
   "license": "MIT",
   "author": {
     "name": "Uglo",
@@ -42,5 +42,9 @@
   },
   "engines": {
     "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }
