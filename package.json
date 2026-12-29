@@ -1,0 +1,46 @@
+{
+  "name": "n8n-nodes-uglo",
+  "version": "0.1.0",
+  "description": "n8n community node for Uglo — one gateway for 20 cloud storage services",
+  "license": "MIT",
+  "author": {
+    "name": "Uglo",
+    "url": "https://uglohub.com"
+  },
+  "homepage": "https://uglohub.com/docs/quickstart",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abcamus/n8n-nodes-uglo"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "uglo",
+    "mcp",
+    "cloud-storage"
+  ],
+  "files": [
+    "nodes",
+    "credentials",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "credentials/UgloApi.credentials.js"
+    ],
+    "nodes": [
+      "nodes/Uglo/Uglo.node.js"
+    ]
+  },
+  "scripts": {
+    "check": "node --check nodes/Uglo/Uglo.node.js && node --check credentials/UgloApi.credentials.js"
+  },
+  "dependencies": {
+    "n8n-workflow": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
